@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de horário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Agende seu horário conosco!</h1>
+        <p>Agende seu horário de forma simples e rápida, no nosso restaurante o agendamento é obrigatório!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2>Faça seu agendamento</h2>
+
+            <form id="formAgendamento">
+
+                <label for="nome">Nome completo</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="telefone">Telefone</label>
+                <input
+                    type="tel"
+                    id="telefone"
+                    placeholder="(00) 00000-0000"
+                    required
+                >
+
+                
+
+                <label for="data">Escolha a data</label>
+                <input
+                    type="date"
+                    id="data"
+                    required
+                >
+
+                <label for="horario">Escolha o horário</label>
+                <select id="horario" required>
+                    <option value="">Selecione uma data</option>
+                </select>
+
+                <button type="submit" id="btnConfirmar">
+                    Confirmar agendamento
+                </button>
+
+            </form>
+
+            <div id="mensagem"></div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Agendamentos realizados:</h2>
+
+            <div id="listaAgendamentos">
+                <p>Nenhum agendamento realizado.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AgendaFácil - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
